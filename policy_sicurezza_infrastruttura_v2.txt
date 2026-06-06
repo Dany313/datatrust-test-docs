@@ -1,0 +1,9 @@
+DATATRUST SOLUTIONS - NOTA INFORMATIVA SICUREZZA IT
+Documento aggiornato al: 10 Settembre 2026
+
+Dipartimento IT - Monitoraggio Infrastrutture Europee
+Il team di Cybersecurity ha segnalato una vulnerabilità di grado "Medio" nei firewall dei nostri server centrali situati a Francoforte. La falla potrebbe permettere accessi non autorizzati ai log di sistema, sebbene i dati dei clienti risultino criptati e al sicuro.
+
+Azione richiesta: Aggiornamento immediato delle patch di sicurezza sui nodi europei (Patch KB-9008).
+Scadenza: 10 Ottobre 2026.
+Budget approvato per l'intervento: 8.500 EUR, allocati per il pagamento degli straordinari del team di rete.

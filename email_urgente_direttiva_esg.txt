@@ -1,0 +1,16 @@
+Da: Mario Rossi (CEO)
+A: Tutti i dipendenti; Reparto IT; Reparto Compliance
+Data: 28 Settembre 2026
+Oggetto: URGENTE - Nuova Direttiva Europea ESG e Aggiornamento Database
+
+Team,
+vi scrivo per comunicarvi che la Commissione Europea ha appena anticipato l'entrata in vigore della nuova Tassonomia Verde. 
+A partire dal 15 Novembre 2026, tutti i nostri report sui fondi sostenibili dovranno includere il parametro "Impatto Idrico".
+
+Azione per il Dipartimento IT:
+È necessario aggiornare i database relazionali per accogliere questo nuovo campo entro il 5 Novembre. 
+Criticità: Media. Se non lo facciamo, i report generati automaticamente per i clienti saranno non conformi.
+Per questa implementazione non è previsto un budget extra, andrà coperto con i fondi ordinari del Q4.
+
+Buon lavoro a tutti,
+Mario.

@@ -1,0 +1,11 @@
+TICKET ASSISTENZA #404 - PORTALE CLIENTI
+Data apertura: 02 Ottobre 2026
+Mittente: Omega Investimenti (Cliente Istituzionale)
+Categoria: Rischio Operativo (Basso)
+
+Messaggio del cliente:
+"Buongiorno, segnaliamo che a oggi non abbiamo ancora ricevuto i moduli riassuntivi fiscali relativi al terzo trimestre per il nostro portafoglio. I documenti dovevano essere disponibili sulla vostra piattaforma entro il 1° Ottobre."
+
+Nota interna (Customer Care):
+Il ritardo è dovuto a un disservizio temporaneo del server di posta in uscita. 
+Azione richiesta: Inviare i documenti manualmente via PEC entro 48 ore.
